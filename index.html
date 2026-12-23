@@ -242,6 +242,9 @@ body.bossmode .vignette{opacity:1;animation:breathe 1.6s ease-in-out infinite}
 .toast{position:fixed;bottom:26px;left:50%;transform:translateX(-50%) translateY(20px);background:rgba(18,22,44,.95);border:1px solid rgba(255,255,255,.15);padding:11px 20px;border-radius:14px;font-weight:700;font-size:14.5px;z-index:120;opacity:0;transition:.3s;pointer-events:none;box-shadow:0 12px 30px rgba(0,0,0,.4);white-space:nowrap}
 .toast.show{opacity:1;transform:translateX(-50%)}
 </style>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
 </head>
 <body>
 <canvas id="fx"></canvas>
@@ -1124,5 +1127,6 @@ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(setIcons);
 /* ================= البداية ================= */
 buildHub();renderHub();renderBest();
 </script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});</script>
 </body>
 </html>
